@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">PIZZA_SANSKAR</string>
+    <string name="pizza_type">Pizza Type</string>
+    <string name="pizza_size">Pizza Size</string>
+    <string name="quantity">Quantity</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="delivery_mode">Delivery Mode</string>
+    <string name="notify_me">Notify me when my order is ready</string>
+    <string name="place_order">Place Order</string>
+</resources>
